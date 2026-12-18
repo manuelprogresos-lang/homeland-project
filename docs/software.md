@@ -55,6 +55,8 @@ flowchart TD
 
 ## Primer laboratorio: fundamentos Linux
 
+**[Abrir HOMELAND LAB 001 — Linux Fundamentals](labs/001-linux-fundamentals.md)** · Guía de comandos, ejercicios y registro de resultados.
+
 **Objetivo:** continuar la formación de Manuelito en Linux, aplicándola a un entorno de prueba, antes de instalar servicios en los servidores definitivos.
 
 - [ ] Disponer de un entorno Linux de práctica autorizado; confirmar su distribución y versión.
