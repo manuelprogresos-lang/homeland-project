@@ -15,6 +15,10 @@ Centro de documentación pública de MDL Systemd / Bonaire.
 
 - [Arquitectura conceptual y hoja de implementación](arquitectura.md) — diseño en desarrollo, capas, alternativas de distribución y validación.
 
+## Software y aprendizaje
+
+- [Ecosistema de software y ruta de aprendizaje](software.md) — tecnologías candidatas, fases, laboratorio Linux y fuentes oficiales.
+
 ## Protocolo de documentación
 
 1. Confirmar el modelo y componentes con el propietario antes de registrarlos.
