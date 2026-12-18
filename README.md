@@ -5,7 +5,9 @@
 <h1 align="center">HOMELAND PROJECT 2.0</h1>
 <p align="center"><strong>INFRASTRUCTURE · SYSTEMS · INNOVATION</strong></p>
 <p align="center">MDL Systemd · Bonaire, Caribe Neerlandés</p>
-<p align="center"><a href="#proyecto">Proyecto</a> · <a href="#infraestructura">Infraestructura</a> · <a href="#tecnologías">Tecnologías</a> · <a href="#hoja-de-ruta">Hoja de ruta</a> · <a href="#english">English</a></p>
+<p align="center"><a href="#proyecto">Proyecto</a> · <a href="#infraestructura">Infraestructura</a> · <a href="#tecnologías">Tecnologías</a> · <a href="#hoja-de-ruta">Hoja de ruta</a> · <a href="docs/README.md">Documentación</a> · <a href="#english">English</a></p>
+
+<p align="center"><strong><a href="https://manuelprogresos-lang.github.io/homeland-project/">Visitar el sitio web oficial de HOMELAND ↗</a></strong></p>
 
 ---
 
@@ -35,6 +37,7 @@ Los dos sistemas proyectados comparten una identidad cristiana y monocromática 
 | Hardware por confirmar | Hardware por confirmar |
 | Función técnica por definir | Función técnica por definir |
 | Planificado | Planificado |
+| [Ficha técnica YESHUA](docs/servidores/yeshua.md) | [Ficha técnica IESOUS](docs/servidores/iesous.md) |
 
 [Consultar los logotipos originales](assets/logos/README.md).
 
@@ -69,11 +72,17 @@ flowchart TD
 - [x] Definir la dirección visual monocromática.
 - [x] Crear el banner principal y la documentación inicial.
 - [x] Incorporar los logotipos originales de YESHUA e IESOUS.
-- [ ] Documentar el inventario de hardware.
+- [ ] Documentar el inventario de hardware (fichas iniciales creadas; datos pendientes).
 - [ ] Diseñar la arquitectura de red detallada.
 - [ ] Preparar el entorno Linux y de virtualización.
 - [ ] Validar servicios, seguridad y copias de seguridad.
-- [ ] Construir y publicar GitHub Pages.
+- [x] Construir y publicar GitHub Pages.
+
+## Documentación técnica
+
+- [Índice de documentación](docs/README.md).
+- [YESHUA: ficha de hardware, sistema y arquitectura](docs/servidores/yeshua.md).
+- [IESOUS: ficha de hardware, sistema y arquitectura](docs/servidores/iesous.md).
 
 ## Seguridad
 
