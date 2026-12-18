@@ -19,6 +19,12 @@ Centro de documentación pública de MDL Systemd / Bonaire.
 
 - [Ecosistema de software y ruta de aprendizaje](software.md) — tecnologías candidatas, fases, laboratorio Linux y fuentes oficiales.
 
+## Laboratorios prácticos
+
+| Laboratorio | Objetivo | Estado |
+| --- | --- | --- |
+| [LAB 001 — Linux Fundamentals](labs/001-linux-fundamentals.md) | Documentación, archivos, permisos y procesos | Pendiente de ejecución |
+
 ## Protocolo de documentación
 
 1. Confirmar el modelo y componentes con el propietario antes de registrarlos.
