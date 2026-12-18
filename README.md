@@ -29,11 +29,14 @@ Los dos sistemas proyectados comparten una identidad cristiana y monocromática 
 
 | YESHUA | IESOUS |
 | :---: | :---: |
+| <img src="assets/logos/YESHUA.png" width="320" alt="Logotipo original de YESHUA" /> | <img src="assets/logos/IEOUS.png" width="320" alt="Logotipo original de IESOUS" /> |
 | **ישוע** | **Ἰησοῦς** |
 | Identidad hebrea | Identidad griega |
 | Hardware por confirmar | Hardware por confirmar |
 | Función técnica por definir | Función técnica por definir |
 | Planificado | Planificado |
+
+[Consultar los logotipos originales](assets/logos/README.md).
 
 ### Arquitectura conceptual
 
@@ -65,7 +68,7 @@ flowchart TD
 - [x] Crear el repositorio de GitHub.
 - [x] Definir la dirección visual monocromática.
 - [x] Crear el banner principal y la documentación inicial.
-- [ ] Incorporar los logotipos originales de YESHUA e IESOUS.
+- [x] Incorporar los logotipos originales de YESHUA e IESOUS.
 - [ ] Documentar el inventario de hardware.
 - [ ] Diseñar la arquitectura de red detallada.
 - [ ] Preparar el entorno Linux y de virtualización.
