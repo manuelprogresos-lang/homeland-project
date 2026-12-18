@@ -11,6 +11,10 @@ Centro de documentación pública de MDL Systemd / Bonaire.
 | YESHUA | ישוע | Planificado | [Ficha técnica](servidores/yeshua.md) |
 | IESOUS | Ἰησοῦς | Planificado | [Ficha técnica](servidores/iesous.md) |
 
+## Arquitectura e implementación
+
+- [Arquitectura conceptual y hoja de implementación](arquitectura.md) — diseño en desarrollo, capas, alternativas de distribución y validación.
+
 ## Protocolo de documentación
 
 1. Confirmar el modelo y componentes con el propietario antes de registrarlos.
