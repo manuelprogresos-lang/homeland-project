@@ -1,0 +1,85 @@
+<p align="center">
+  <img src="banner.webp" alt="HOMELAND PROJECT 2.0 — MDL Systemd, Bonaire" width="100%" />
+</p>
+
+<h1 align="center">HOMELAND PROJECT 2.0</h1>
+<p align="center"><strong>INFRASTRUCTURE · SYSTEMS · INNOVATION</strong></p>
+<p align="center">MDL Systemd · Bonaire, Caribe Neerlandés</p>
+<p align="center"><a href="#proyecto">Proyecto</a> · <a href="#infraestructura">Infraestructura</a> · <a href="#tecnologías">Tecnologías</a> · <a href="#hoja-de-ruta">Hoja de ruta</a> · <a href="#english">English</a></p>
+
+---
+
+> **Estado del proyecto: planificación y documentación inicial.** HOMELAND es un laboratorio de aprendizaje y experimentación. Las especificaciones de hardware y los servicios se publicarán a medida que se confirmen y se validen.
+
+## Proyecto
+
+HOMELAND es el laboratorio tecnológico de Manuelito, vinculado al desarrollo futuro de **MDL Systemd** en Bonaire.
+
+### Misión
+
+Desarrollar conocimientos prácticos en infraestructura de servidores, Linux, redes, automatización y servicios digitales, creando una base técnica para soluciones profesionales orientadas a negocios, iglesias y organizaciones.
+
+### Visión
+
+Construir un entorno de aprendizaje y experimentación reproducible, seguro y escalable que contribuya al desarrollo tecnológico de Bonaire y, a futuro, de otras islas del Caribe Neerlandés.
+
+## Infraestructura
+
+Los dos sistemas proyectados comparten una identidad cristiana y monocromática inspirada en los nombres de Jesús en hebreo y griego.
+
+| YESHUA | IESOUS |
+| :---: | :---: |
+| **ישוע** | **Ἰησοῦς** |
+| Identidad hebrea | Identidad griega |
+| Hardware por confirmar | Hardware por confirmar |
+| Función técnica por definir | Función técnica por definir |
+| Planificado | Planificado |
+
+### Arquitectura conceptual
+
+~~~mermaid
+flowchart TD
+    N["Red del laboratorio"] -.-> Y["YESHUA"]
+    N -.-> I["IESOUS"]
+~~~
+
+*Propuesta conceptual, no topología implementada. La imagen de portada es ilustrativa y no representa el inventario real de equipos.*
+
+## Tecnologías
+
+| Área | Tecnología o enfoque previsto | Estado |
+| --- | --- | --- |
+| Sistemas | Linux | Planificado |
+| Virtualización | Proxmox VE | Planificado |
+| Contenedores | Docker | Planificado |
+| Orquestación | Kubernetes | Planificado |
+| Redes | Diseño y segmentación | Planificado |
+| Almacenamiento | NAS y copias de seguridad | Planificado |
+| Inteligencia artificial | Experimentación local y automatización | Planificado |
+| Seguridad | Administración segura y monitorización | Planificado |
+
+**Estados:** Planificado = por diseñar o confirmar; En desarrollo = trabajo iniciado; Implementado = configurado y verificado.
+
+## Hoja de ruta
+
+- [x] Crear el repositorio de GitHub.
+- [x] Definir la dirección visual monocromática.
+- [x] Crear el banner principal y la documentación inicial.
+- [ ] Incorporar los logotipos originales de YESHUA e IESOUS.
+- [ ] Documentar el inventario de hardware.
+- [ ] Diseñar la arquitectura de red detallada.
+- [ ] Preparar el entorno Linux y de virtualización.
+- [ ] Validar servicios, seguridad y copias de seguridad.
+- [ ] Construir y publicar GitHub Pages.
+
+## Seguridad
+
+Este repositorio es público. Las credenciales, claves SSH, tokens, configuraciones privadas, direcciones IP internas, datos de clientes y copias de seguridad no deben publicarse aquí.
+
+## English
+
+**HOMELAND PROJECT 2.0** is a learning and infrastructure lab by Manuelito, connected to the future MDL Systemd initiative in Bonaire. Its planned areas include Linux, virtualization, networking, storage, AI, automation and secure administration. Hardware specifications and service status will be published only when confirmed.
+
+---
+
+<p align="center"><strong>HOMELAND PROJECT 2.0</strong> · MDL Systemd · Bonaire</p>
